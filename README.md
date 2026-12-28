@@ -23,3 +23,7 @@ Search shows the first 12 pull requests and refreshes every 30 minutes, or when 
 ## Build
 
 `./build.sh` makes `build/PR Feed.app`. `swift test` runs the tests.
+
+## License
+
+[MIT](LICENSE)
